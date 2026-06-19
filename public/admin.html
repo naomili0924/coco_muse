@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Coupon Manager · Coco Muse</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <main class="admin-layout">
+    <header>
+      <p class="eyebrow">COCO MUSE</p>
+      <h1>Coupon manager</h1>
+      <p class="lede">Create unique coupon codes and export them as a CSV file.</p>
+    </header>
+    <form id="coupon-form" class="checkout admin-form">
+      <label>Admin key
+        <input id="admin-key" type="password" autocomplete="current-password" required>
+      </label>
+      <div class="form-grid">
+        <label>Number of coupons
+          <input id="count" type="number" min="1" max="10000" value="100" required>
+        </label>
+        <label>Code prefix
+          <input id="prefix" value="COCO" maxlength="16" required>
+        </label>
+        <label>Discount amount ($)
+          <input id="amount" type="number" min="0.01" max="10000" step="0.01" value="5.00" required>
+        </label>
+        <label>Uses per code
+          <input id="uses" type="number" min="1" value="1" required>
+        </label>
+        <label class="wide">Campaign name
+          <input id="name" value="Coco Muse promotion" maxlength="120" required>
+        </label>
+      </div>
+      <button id="generate" type="submit">Generate coupons</button>
+      <p id="admin-message" role="status"></p>
+      <div id="result" hidden>
+        <h2>Coupons are ready</h2>
+        <p>Download and store this file safely. Coupon codes cannot be recovered from the database later.</p>
+        <button id="download" type="button" class="secondary">Download CSV</button>
+      </div>
+    </form>
+  </main>
+  <script type="module" src="/admin.js"></script>
+</body>
+</html>

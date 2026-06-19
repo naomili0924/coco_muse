@@ -1,20 +1,27 @@
 # Coco Muse Coupons
 
-Coco Muse uses Square Marketing coupons through the existing Square checkout. No custom checkout, database, developer API token, or local server is required.
+Coco Muse currently uses Square Marketing coupons through the existing Square checkout. The repository also retains the earlier custom-checkout prototype for reference; it is not required for the live coupon workflow.
 
-## Create a coupon
+## Current workflow: Square-native coupons
 
 1. Sign in to [Square Dashboard](https://app.squareup.com/).
 2. Open **Customers → Marketing → Coupons**.
 3. Select **Create coupon**.
-4. Enter the unique coupon code and discount details.
+4. Enter the unique code and discount details.
 5. Review the redemption limit, eligible items, and expiration date.
 6. Select **Activate**.
 
-Square currently creates vanity-code coupons individually in the Dashboard. Repeat this process for each unique code.
+Manage existing coupons at [Square Dashboard → Marketing → Coupons](https://app.squareup.com/dashboard/customers/marketing/coupons).
 
-## Manage coupons
+Square currently creates vanity-code coupons individually in the Dashboard. See [Square's coupon documentation](https://squareup.com/help/article/8485-create-vanity-code-coupons) for supported options.
 
-Open [Square Dashboard → Marketing → Coupons](https://app.squareup.com/dashboard/customers/marketing/coupons) to view, cancel, or duplicate coupons.
+## Archived prototype
 
-For additional details, see [Square's coupon documentation](https://squareup.com/help/article/8485-create-vanity-code-coupons).
+The source code in this repository is an earlier custom Square checkout experiment featuring:
+
+- PostgreSQL-backed unique coupon codes
+- Bulk coupon generation and CSV export
+- Square Catalog, Orders, and Payments API integration
+- A custom customer checkout and local coupon manager
+
+It is preserved as reference code and is not connected to the live Coco Muse website.

@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Coco Muse Checkout</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <main>
+    <header><p class="eyebrow">COCO MUSE</p><h1>Your order</h1></header>
+    <section id="products" class="products" aria-live="polite">Loading the collection…</section>
+    <section class="checkout">
+      <h2>Checkout</h2>
+      <div id="cart"></div>
+      <label>Email <input id="email" type="email" autocomplete="email" placeholder="you@example.com"></label>
+      <div class="coupon-row">
+        <label>Coupon code <input id="coupon" autocomplete="off" placeholder="COCO-XXXXXXXXXX"></label>
+        <button id="apply" type="button" class="secondary">Apply</button>
+      </div>
+      <p id="coupon-message" role="status"></p>
+      <div id="card-container"></div>
+      <button id="pay" disabled>Pay securely</button>
+      <p id="message" role="status"></p>
+    </section>
+  </main>
+  <script type="module" src="/checkout.js"></script>
+</body>
+</html>
